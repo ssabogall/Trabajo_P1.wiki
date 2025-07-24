@@ -1,4 +1,4 @@
-# 1. Integrantes
+# 1. Team group
 
 - Alejandra Suarez Sepulveda
 - simon martinez Gomez
