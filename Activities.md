@@ -1,4 +1,4 @@
-# 1.Integrantes
+# 1. Integrantes
 
 - Alejandra Suarez Sepulveda
 - simon martinez Gomez
@@ -6,7 +6,7 @@
 - Carlos David Sanchez 
 
 
-# 2.Creation vision board
+# 2. Creation vision board
 
 
 Images of the project:
@@ -19,3 +19,6 @@ Requirements:
 
 
 https://miro.com/welcomeonboard/OG83Y2tObTNodEZXN1VNTWZLem0wSlVKVXJKU2RpNGRuaTQ0YWVhZGJtcExTTU5iUHNQMmpsc2VlTmRDZjdoRGxaYVBqTzE4ekxrd1U5TUhYNUhSSWVTOWg4VzRQRm1HdVBEWUtMUTB3dTFRekd2bFM5Mms5RytoS3VySzBpb1pQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=419014520699
+
+
+# 3. Requirements prioritisation
