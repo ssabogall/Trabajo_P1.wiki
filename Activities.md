@@ -1,11 +1,11 @@
 ### Creation vision board
 
 
-Imagenes del proyecto:
+Images of the project:
 
 <img width="1123" height="671" alt="image" src="https://github.com/user-attachments/assets/826987fa-859b-48dd-8436-4c9ecfafd517" />
 
-requirements:
+Requirements:
 
 <img width="492" height="617" alt="image" src="https://github.com/user-attachments/assets/c93ec2d4-6712-4a1a-9c56-ab9edbe03532" />
 
