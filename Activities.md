@@ -1,4 +1,12 @@
-### Creation vision board
+### 1.Integrantes
+
+# Alejandra Suarez Sepulveda
+# simon martinez Gomez
+# Santiago Sabogal Lozano (scrum master)
+# Carlos David Sanchez 
+
+
+### 2.Creation vision board
 
 
 Images of the project:
