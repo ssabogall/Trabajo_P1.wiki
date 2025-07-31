@@ -48,6 +48,20 @@
 ---
 
 # WEEKLY 2: 01-08-2025
+
+**Carlos David Sanchez Soto**
+---
+### **What work did you complete last week?**
+- 
+- 
+### **Are you facing any problem or issues?**
+- 
+- 
+
+### **What have you planned for this week?**
+- 
+
+---
   
 # WEEKLY 3: 08-08-2025  
 # WEEKLY 4: 15-08-2025  
