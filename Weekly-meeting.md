@@ -82,6 +82,20 @@
 **Carlos David Sanchez Soto**
 ---
 ---
+
+**Simón Martínez Gómez**
+---
+**What work did you complete last week?**
+- creation of superuser, models and application 
+- recopilation of information about the business for the creation of the data base diagram
+- 
+
+**Are you facing any problem or issues?**
+- 
+
+**What have you planned for this week?**
+- creating and loading the models in django for the inventory system 
+---
   
 # WEEKLY 3: 08-08-2025  
 # WEEKLY 4: 15-08-2025  
