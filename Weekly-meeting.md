@@ -32,6 +32,20 @@
 - advance the front of other subsites  
 ---
 
+**Carlos David Sanchez Soto**
+---
+### **What work did you complete last week?**
+-Participate in the creation of templates and requirements
+-We prioritize some requirements that we carry out with the Moscow method
+
+### **Are you facing any problem or issues?**
+-seek to plan and organize when we are going to carry out our tasks
+-know how to differentiate some of the requirements from others that are had
+
+### **What have you planned for this week?**
+-I plan to get ahead on part of delivery 1 and finish some things that are missing.
+---
+
 # WEEKLY 2: 01-08-2025
   
 # WEEKLY 3: 08-08-2025  
