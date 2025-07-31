@@ -25,3 +25,5 @@ https://miro.com/welcomeonboard/OG83Y2tObTNodEZXN1VNTWZLem0wSlVKVXJKU2RpNGRuaTQ0
 
 <img width="422" height="383" alt="imagen" src="https://github.com/user-attachments/assets/f011e263-b99d-4d29-98c8-b71f38f01358" />
 <img width="423" height="272" alt="imagen" src="https://github.com/user-attachments/assets/6b053357-79ff-49ba-9537-ac3157d4e291" />
+
+Link: https://eafit-my.sharepoint.com/:x:/g/personal/ssabogall_eafit_edu_co/EdexGg35IzJOjr8u-EttFRQBV71mQ-K_Jfi3-N28jyUKng?e=6ieWwS
