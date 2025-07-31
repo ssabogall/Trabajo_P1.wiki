@@ -6,7 +6,7 @@
 - Carlos David Sanchez 
 
 
-# 2. Creation vision board
+# 2. Product vision board
 
 
 Images of the project:
