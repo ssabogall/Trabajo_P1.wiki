@@ -46,9 +46,37 @@
 - I plan to get ahead on part of delivery 1 and finish some things that are missing.
 
 ---
+**Santiago Sabogal Lozano
+
+### **What work did you complete last week?**
+- I corrected the requirements specification, incorporating the teacher's feedback. 
+- I participated in the **prioritization of the requirements**, applying the *MoSCoW* technique (*Must, Should, Could, Won’t*), and we organized them by sprint.  
+
+### **Are you facing any problem or issues?**
+- Difficulty in deciding which requirements to prioritize.
+- Finding viable templates for both mobile and desktop versions of the front end.
+- I don´t remenber a team writing the weekly
+
+### **What have you planned for this week?**
+- Continue working on the Deliverable 1 template.
+- advance the front of other subsites  
+- Creations the proyects with django and templates for of Data Base
+---
 
 # WEEKLY 2: 01-08-2025
 
+**Santiago Sabogal Lozano
+
+### **What work did you complete last week?**
+
+
+### **Are you facing any problem or issues?**
+
+
+### **What have you planned for this week?**
+
+
+---
 **Carlos David Sanchez Soto**
 ---
 ### **What work did you complete last week?**
