@@ -1,7 +1,8 @@
 # WEEKLY 1: 18-07-2025
-# WEEKLY 2: 25-07-2025
 ---
+# WEEKLY 2: 25-07-2025
 **Alejandra Suarez Sepulveda**
+---
 ### **What work did you complete last week?**
 - I contributed to the **requirements specification**, taking into account the template shown in class.  
 - I participated in the **prioritization of the requirements**, applying the *MoSCoW* technique (*Must, Should, Could, Won’t*), and we organized them by sprint.  
