@@ -47,6 +47,7 @@
 
 ---
 **Santiago Sabogal Lozano**
+---
 
 ### **What work did you complete last week?**
 - I corrected the requirements specification, incorporating the teacher's feedback. 
@@ -65,7 +66,7 @@
 
 # WEEKLY 2: 01-08-2025
 
-**Santiago Sabogal Lozano
+**Santiago Sabogal Lozano**
 
 ### **What work did you complete last week?**
 
