@@ -1,16 +1,16 @@
 # WEEKLY 1: 25-07-2025
 **Alejandra Suarez Sepulveda**
 ---
-### **What work did you complete last week?**
+**What work did you complete last week?**
 - I contributed to the **requirements specification**, taking into account the template shown in class.  
 - I participated in the **prioritization of the requirements**, applying the *MoSCoW* technique (*Must, Should, Could, Won’t*), and we organized them by sprint.  
 - I started working on the *Deliverable 1* template, completing section **1.1 (Product Perspective)**.
 
-### **Are you facing any problem or issues?**
+**Are you facing any problem or issues?**
 - One of the challenges was communication to coordinate the pending tasks.  
 - We had some doubts about how to correctly apply the requirements specification template, but we solved them by reviewing the examples provided by the teacher.
 
-### **What have you planned for this week?**
+**What have you planned for this week?**
 - Continue working on the *Deliverable 1* template.  
 
 - Support the review of the specified requirements uploaded to the Wiki for **Sprint 1**, ensuring that: The format is correct, each requirement includes a description, and a responsible team member is assigned.  
@@ -18,47 +18,47 @@
 ---
 **Simón Martínez Gómez**
 ---
-### **What work did you complete last week?**
+**What work did you complete last week?**
 - I corrected the requirements specification, incorporating the teacher's feedback. 
 - I participated in the **prioritization of the requirements**, applying the *MoSCoW* technique (*Must, Should, Could, Won’t*), and we organized them by sprint.  
 - I created the front end of the landing page and designed a potential template for the rest of the website.
 
-### **Are you facing any problem or issues?**
+**Are you facing any problem or issues?**
 - Difficulty in deciding which requirements to prioritize.
 - Finding viable templates for both mobile and desktop versions of the front end.
 
-### **What have you planned for this week?**
+**What have you planned for this week?**
 - Continue working on the Deliverable 1 template.
 - advance the front of other subsites  
 ---
 
 **Carlos David Sanchez Soto**
 ---
-### **What work did you complete last week?**
+**What work did you complete last week?**
 - Participate in the creation of templates and requirements
 - We prioritize some requirements that we carry out with the Moscow method
 
-### **Are you facing any problem or issues?**
+**Are you facing any problem or issues?**
 - seek to plan and organize when we are going to carry out our tasks
 - know how to differentiate some of the requirements from others that are had
 
-### **What have you planned for this week?**
+**What have you planned for this week?**
 - I plan to get ahead on part of delivery 1 and finish some things that are missing.
 
 ---
 **Santiago Sabogal Lozano**
 ---
 
-### **What work did you complete last week?**
+**What work did you complete last week?**
 - I corrected the requirements specification, incorporating the teacher's feedback. 
 - I participated in the **prioritization of the requirements**, applying the *MoSCoW* technique (*Must, Should, Could, Won’t*), and we organized them by sprint.  
 
-### **Are you facing any problem or issues?**
+**Are you facing any problem or issues?**
 - Difficulty in deciding which requirements to prioritize.
 - Finding viable templates for both mobile and desktop versions of the front end.
 - I don´t remenber a team writing the weekly
 
-### **What have you planned for this week?**
+**What have you planned for this week?**
 - Continue working on the Deliverable 1 template.
 - advance the front of other subsites  
 - Creations the proyects with django and templates for of Data Base
