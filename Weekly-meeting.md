@@ -81,18 +81,6 @@
 ---
 **Carlos David Sanchez Soto**
 ---
-
-What work did you complete last week?
-- 
-- 
-Are you facing any problem or issues?
-- 
-- 
-
-What have you planned for this week?
-- 
--
-
 ---
   
 # WEEKLY 3: 08-08-2025  
