@@ -67,6 +67,7 @@
 # WEEKLY 2: 01-08-2025
 
 **Santiago Sabogal Lozano**
+---
 
 ### **What work did you complete last week?**
 
