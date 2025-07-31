@@ -46,7 +46,7 @@
 - I plan to get ahead on part of delivery 1 and finish some things that are missing.
 
 ---
-**Santiago Sabogal Lozano
+**Santiago Sabogal Lozano**
 
 ### **What work did you complete last week?**
 - I corrected the requirements specification, incorporating the teacher's feedback. 
