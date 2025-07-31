@@ -69,26 +69,26 @@
 **Santiago Sabogal Lozano**
 ---
 
-### **What work did you complete last week?**
+**What work did you complete last week?**
 
 
-### **Are you facing any problem or issues?**
+**Are you facing any problem or issues?**
 
 
-### **What have you planned for this week?**
+**What have you planned for this week?**
 
 
 ---
 **Carlos David Sanchez Soto**
 ---
-### **What work did you complete last week?**
+**What work did you complete last week?**
 - 
 - 
-### **Are you facing any problem or issues?**
+**Are you facing any problem or issues?**
 - 
 - 
 
-### **What have you planned for this week?**
+**What have you planned for this week?**
 - 
 
 ---
