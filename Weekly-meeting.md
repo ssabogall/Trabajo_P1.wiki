@@ -100,6 +100,20 @@
 - Follow up on pending access and ensure blockers are resolved.
 
 ---
+**Simón Martínez Gómez**
+---
+**What work did you complete last week?**
+- creation of superuser, models and application 
+- recopilation of information about the business for the creation of the data base diagram
+- started the data base model for the inventory
+
+**Are you facing any problem or issues?**
+- 
+
+**What have you planned for this week?**
+- creating and loading the models in django for the inventory system 
+---
+
 **Carlos David Sanchez Soto**
 ---
 ---
