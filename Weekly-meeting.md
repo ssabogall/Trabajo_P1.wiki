@@ -65,19 +65,6 @@
 ---
 
 # WEEKLY 2: 01-08-2025
-**Alejandra Suarez Sepulveda**
----
-**What work did you complete last week?**
-- I continued working on *Deliverable 1*.  
-- I helped organize the requirements in the **Backlog**, classifying them based on their priority and sprint.
-
-**Are you facing any problem or issues?**
-- One of the main challenges has been ensuring the requirements are correctly structured and categorized in the backlog.
-
-**What have you planned for this week?**
-- I will help divide the **requirements for Sprint 1** among the team members.  
-- I will begin the **development of my assigned requirements**.  
-- I will also continue advancing the content of *Deliverable 1*.
 
 **Santiago Sabogal Lozano**
 ---
@@ -94,20 +81,6 @@
 ---
 **Carlos David Sanchez Soto**
 ---
----
-
-**Simón Martínez Gómez**
----
-**What work did you complete last week?**
-- creation of superuser, models and application 
-- recopilation of information about the business for the creation of the data base diagram
-- started the data base model for the inventory
-
-**Are you facing any problem or issues?**
-- 
-
-**What have you planned for this week?**
-- creating and loading the models in django for the inventory system 
 ---
   
 # WEEKLY 3: 08-08-2025  
