@@ -123,11 +123,13 @@
 
 
 **Are you facing any problem or issues?**
+
 - I had difficulty figuring out how the Django connection and the direct connection to GitHub works.
 
 **What have you planned for this week?**
--finish delivery 1 before Thursday
--carry out some requirements that we have as a must to advance the project
+
+- finish delivery 1 before Thursday
+- carry out some requirements that we have as a must to advance the project
 
 ---
   
