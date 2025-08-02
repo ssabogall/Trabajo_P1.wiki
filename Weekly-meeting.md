@@ -112,6 +112,7 @@
 
 **What have you planned for this week?**
 - creating and loading the models in django for the inventory system 
+-
 ---
 
 **Carlos David Sanchez Soto**
