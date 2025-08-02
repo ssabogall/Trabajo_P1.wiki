@@ -78,6 +78,7 @@
 - I will help divide the **requirements for Sprint 1** among the team members.  
 - I will begin the **development of my assigned requirements**.  
 - I will also continue advancing the content of *Deliverable 1*.
+
 **Santiago Sabogal Lozano**
 ---
 
