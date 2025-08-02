@@ -101,7 +101,7 @@
 **What work did you complete last week?**
 - creation of superuser, models and application 
 - recopilation of information about the business for the creation of the data base diagram
-- 
+- started the data base model for the inventory
 
 **Are you facing any problem or issues?**
 - 
