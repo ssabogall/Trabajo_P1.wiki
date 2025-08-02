@@ -112,19 +112,23 @@
 
 **What have you planned for this week?**
 - creating and loading the models in django for the inventory system 
--
 ---
-
+---
 **Carlos David Sanchez Soto**
+---
 **What work did you complete last week?**
+
 - We had to advance delivery 1 to deliver it
 - I started to make part of the delivery 1 deliverable
+
+
 **Are you facing any problem or issues?**
 - I had difficulty figuring out how the Django connection and the direct connection to GitHub works.
+
 **What have you planned for this week?**
 -finish delivery 1 before Thursday
 -carry out some requirements that we have as a must to advance the project
----
+
 ---
   
 # WEEKLY 3: 08-08-2025  
