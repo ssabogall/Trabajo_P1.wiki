@@ -70,30 +70,21 @@
 ---
 
 **What work did you complete last week?**
-Finalized the implementation of the new feature for [Project/Module Name].
-
-Conducted testing and fixed critical bugs reported by QA.
-
-Participated in team meetings and contributed to sprint planning.
-
-Submitted documentation for the updated workflow and API changes.
+- Finalized the implementation of the new feature for [Project/Module Name].
+- Conducted testing and fixed critical bugs reported by QA.
+- Participated in team meetings and contributed to sprint planning.
+- Submitted documentation for the updated workflow and API changes.
 
 
 **Are you facing any problem or issues?**
-Encountered some delays due to unclear requirements in one of the tasks. I’ve reached out to the product team for clarification.
-
-Waiting on access permissions for a tool needed to move forward with deployment tasks.
-
+- Encountered some delays due to unclear requirements in one of the tasks. I’ve reached out to the product team for clarification.
+- Waiting on access permissions for a tool needed to move forward with deployment tasks.
 
 **What have you planned for this week?**
-Start working on the integration of [next feature/task].
-
-Continue collaboration with the QA team to close pending bugs.
-
-Assist with code reviews and support teammates where needed.
-
-Follow up on pending access and ensure blockers are resolved.
-
+- Start working on the integration of [next feature/task].
+- Continue collaboration with the QA team to close pending bugs.
+- Assist with code reviews and support teammates where needed.
+- Follow up on pending access and ensure blockers are resolved.
 
 ---
 **Carlos David Sanchez Soto**
