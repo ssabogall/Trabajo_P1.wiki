@@ -108,11 +108,10 @@
 - started the data base model for the inventory
 
 **Are you facing any problem or issues?**
-- 
+- Knowing how to create the model in django
 
 **What have you planned for this week?**
 - creating and loading the models in django for the inventory system 
----
 ---
 **Carlos David Sanchez Soto**
 ---
