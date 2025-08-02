@@ -1,7 +1,7 @@
 # 1. Team group
 
 - Alejandra Suarez Sepulveda
-- simon martinez Gomez
+- Simon martinez Gomez
 - Santiago Sabogal Lozano (scrum master)
 - Carlos David Sanchez 
 
