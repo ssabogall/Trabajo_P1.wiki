@@ -41,7 +41,7 @@ Baneton is intended to be accessible through any modern browser and will be full
 
 
 ## 3.3 Usability requirements
-- US-01: *Consistent Design* The Baneton web app shall maintain a consistent visual structure, using the same color palette, typography, and layout throughout all pages to ensure users feel familiar while navigating the system.
+- US-01: #Consistent Design# The Baneton web app shall maintain a consistent visual structure, using the same color palette, typography, and layout throughout all pages to ensure users feel familiar while navigating the system.
 - US-02: *Performance Response Time* Under normal operating conditions, the system should complete key operations such as registering a sale or updating stock in less than 2 seconds for users with a stable internet connection.
 - US-03: *Accessibility and Mobile Usability* The interface shall be responsive and accessible from mobile devices, ensuring that bakery staff can interact with the platform effectively even when using smartphones or tablets.
 - US-04: *Intuitive navigation* Navigation within the platform should be intuitive and easy to understand, with a logical structure that allows the user to find the main functionalities without the need for prior training.
