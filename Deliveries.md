@@ -19,6 +19,33 @@ The most important interaction is between Django and PostgreSQL: Django processe
 
 Baneton is intended to be accessible through any modern browser and will be fully responsive to mobile devices, enabling bakery staff to manage operations from phones, tablets, or desktops.
 
+### 1.3.2  Product functions
+
+
+### 1.3.3 User characteristics
+
+
+### 1.3.4 Limitations
+
+
+## 1.4 Definitions
+
+
+# 2. References
+
+# 3. Specific requirements
+## 3.1 External interfaces
+
+
+## 3.2 Functions
+
+
+## 3.3 Usability requirements
+- US-01: *Consistent Design* The Baneton web app shall maintain a consistent visual structure, using the same color palette, typography, and layout throughout all pages to ensure users feel familiar while navigating the system.
+- US-02: *Performance Response Time* Under normal operating conditions, the system should complete key operations such as registering a sale or updating stock in less than 2 seconds for users with a stable internet connection.
+- US-03: *Accessibility and Mobile Usability* The interface shall be responsive and accessible from mobile devices, ensuring that bakery staff can interact with the platform effectively even when using smartphones or tablets.
+- US-04: *Intuitive navigation* Navigation within the platform should be intuitive and easy to understand, with a logical structure that allows the user to find the main functionalities without the need for prior training.
+- US-05 *Cross-browser compatibility* The platform must be compatible with the most common browsers (Google Chrome, Firefox, Microsoft Edge, Safari), ensuring a consistent experience regardless of the user's environment.
 
 # DELIVERIES 2: Solutions desing and function preview
 # DELIVERIES 3: MPV
