@@ -7,7 +7,7 @@
 
 
 ## 1.3 Product Overview
-# 1.3.1 Product perspective
+### 1.3.1 Product perspective
 Baneton is an independent, web-based platform designed to centralize and simplify bakery operations such as inventory control, sales tracking, and delivery coordination. While it is not part of a larger system, it is being developed with future integration capabilities in mind—such as support for payment gateways, delivery services, and messaging platforms (e.g., WhatsApp Business or Telegram) to enhance customer communication and automation.
 
 The system is built using Django for the backend and business logic, Bootstrap for a responsive and accessible frontend UI, and PostgreSQL as the database engine to manage dynamic data like inventory, products, sales records, and orders. GitHub is used for version control, allowing collaborative development and tracking of all source code changes.
