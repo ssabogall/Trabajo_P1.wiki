@@ -20,7 +20,12 @@ The most important interaction is between Django and PostgreSQL: Django processe
 Baneton is intended to be accessible through any modern browser and will be fully responsive to mobile devices, enabling bakery staff to manage operations from phones, tablets, or desktops.
 
 ### 1.3.2  Product functions
-
+- Register new products, categories, and suppliers.
+- Record sales transactions with automatic stock deduction.
+- Track ingredient usage in production.
+- Generate daily, weekly, and monthly sales reports.
+- Manage purchase orders for suppliers.
+- Send low-stock notifications.
 
 ### 1.3.3 User characteristics
 
