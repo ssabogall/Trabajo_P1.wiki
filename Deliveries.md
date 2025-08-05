@@ -43,20 +43,34 @@ Baneton is intended to be accessible through any modern browser and will be full
 
 
 ## 3.2 Functions
-- FN-01 - The Baneton system shall generate and display a sales report highlighting the best-selling products.
-- FN-02 - The Baneton system shall provide users with the ability to view all available products that are in stock.
-- FN-03 - The Baneton system shall provide users with the ability to view current and updated prices of all available products.
-- FN-04 - The Baneton system shall track all inventory changes between raw materials and finished products.
-- FN-05 - The Baneton system shall notify the administrator with a visual and/or sound alert when any product or raw material reaches its minimum threshold.
-- FN-06 - The Baneton system shall provide users with the ability to complete and submit an online order form for processing and delivery.
+- FN-01 - The Baneton web app shall generate and display a sales report highlighting the best-selling products.
+
+- FN-02 - The Baneton web app shall provide users with the ability to view all available products that are in stock.
+
+- FN-03 - The Baneton web app shall provide users with the ability to view current and updated prices of all available products.
+
+- FN-04 - The Baneton web app shall track all inventory changes between raw materials and finished products.
+
+- FN-05 - The Baneton web app shall notify the administrator with a visual and/or sound alert when any product or raw material reaches its 
+minimum threshold.
+
+- FN-06 - The Baneton web app shall provide users with the ability to complete and submit an online order form for processing and delivery.
+
 - FN-07 - The development team shall organize the database before deploying the system.
+
 - FN-08 - The development team shall create a relational database structure before deploying the system.
-- FN-09 - The Baneton system shall connect to a configured database to access and store all application data before handling user operations.
-- FN-10 - The Baneton system shall provide administrators with the ability to access a dedicated administrative interface while logged in.
-- FN-11 - The Baneton system shall provide users with the ability to search for desired products during product browsing.
-- FN-12 - The Baneton system shall show the corresponding image for each product while displaying product information.
-- FN-13 - The Baneton system shall provide administrators with the ability to view summarized daily information.
-- FN-14 - The Baneton system shall provide administrators with the ability to view any previous day sales information.
+
+- FN-09 - The Baneton web app shall connect to a configured database to access and store all application data before handling user operations.
+
+- FN-10 - The Baneton web app shall provide administrators with the ability to access a dedicated administrative interface while logged in.
+
+- FN-11 - The Baneton web app shall provide users with the ability to search for desired products during product browsing.
+
+- FN-12 - The Baneton web app shall show the corresponding image for each product while displaying product information.
+
+- FN-13 - The Baneton web app shall provide administrators with the ability to view summarized daily information.
+
+- FN-14 - The Baneton web app shall provide administrators with the ability to view any previous day sales information.
 
 
 
