@@ -1,7 +1,7 @@
 # DELIVERIES 1: Project definition and software requirements specification
 # 1. Introduction
 ## 1.1  Purpose
-
+Baneton is a web-based application designed for bakeries to efficiently manage inventory, track sales, and monitor product stock levels in real-time. The purpose of this system is to provide bakery owners and employees with a centralized platform to record daily production, sales transactions, and raw material usage, ensuring accurate tracking and reducing waste. Furthermore, it offers a platform for online sales and customer communication.
 
 ## 1.2 Scope
 We will develop a web application called Baneton, which will serve as an integrated platform for managing the bakery's operations. The application is designed to help bakery owners and staff manage daily processes such as sales tracking, inventory management and delivery coordination. The platform will reduce reliance on manual tools such as paper records or messaging apps like WhatsApp.
