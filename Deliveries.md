@@ -49,6 +49,59 @@ Baneton is intended to be accessible through any modern browser and will be full
 
 # 2. References
 
+
+1. **ISO/IEC/IEEE 29148:2011 – Systems and Software Engineering — Requirements Engineering**  
+   This international standard helped us structure and write this Software Requirements Specification (SRS). It ensured that our requirements were clear, complete, and traceable throughout the document.
+
+2. **Product Vision Board – Baneton**  
+   This internal document was essential in defining the main goals of the project. It helped us understand who the users are, what problems they face, and which features would provide the most value. It also guided the functional scope of the system from the beginning.
+
+3. **Functional Requirements Document (Book.pdf)**  
+   This file contains the core functional requirements of the system. They were written using a semi-structured format and the MoSCoW prioritization method, helping us decide what features are essential and which ones can wait.
+
+4. **Research Article – “Towards a New Template for the Specification of Requirements in Semi-Structured Natural Language”**  
+    [https://www.researchgate.net/publication/339396006](https://www.researchgate.net/publication/339396006)  
+   This paper inspired us to write our requirements more clearly and in a way that can be verified. It provided useful examples and structure, especially for functional sections.
+
+5. **GitHub – Baneton Project Wiki**  
+   We used GitHub as our main platform for writing and sharing documentation. It also allowed us to keep track of changes and collaborate as a team in an organized way.  
+    `https://github.com/your-repo/Baneton/wiki`
+
+6. **Tools and Technologies Used**
+
+   - **Django** – Backend framework that handles server-side logic.  
+      [https://docs.djangoproject.com/en/5.0/](https://docs.djangoproject.com/en/5.0/)
+
+   - **Django REST Framework** – Tool for building RESTful APIs.  
+     [https://www.django-rest-framework.org](https://www.django-rest-framework.org)
+
+   - **PostgreSQL** – Relational database used to store application data.  
+      [https://www.postgresql.org/docs/](https://www.postgresql.org/docs/)
+
+   - **Bootstrap** – CSS framework for responsive UI design.  
+      [https://getbootstrap.com/](https://getbootstrap.com/)
+
+   - **Tailwind CSS** – Utility-first CSS framework for fast UI development.  
+      [https://tailwindcss.com/docs/installation](https://tailwindcss.com/docs/installation)
+
+   - **HTML/CSS/JavaScript** – Core frontend technologies for building the interface.  
+      [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)  
+      [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)  
+      [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+   - **React** – JavaScript library used to create dynamic, component-based user interfaces.  
+      [https://react.dev/](https://react.dev/)
+
+   - **GitHub** – Platform for version control and collaborative development.  
+      [https://github.com](https://github.com)
+
+7. **YouTube – “Speak English with Mr. Duncan”**  
+    [https://www.youtube.com/user/duncaninchina](https://www.youtube.com/user/duncaninchina)  
+   This YouTube channel was a helpful resource for improving our English listening and writing skills, which helped us create better documentation.
+
+
+
+
 # 3. Specific requirements
 ## 3.1 External interfaces
 
