@@ -34,7 +34,18 @@ Baneton is intended to be accessible through any modern browser and will be full
 
 
 ## 1.4 Definitions
-
+| Term/Acronym | Definition |
+|--------------|------------|
+| **SRS** | Software Requirements Specification – a document that describes what the software will do and how it will be expected to perform. |
+| **UI** | User Interface – the visual elements through which a user interacts with the software. |
+| **UX** | User Experience – the overall experience and satisfaction of a user when interacting with the system. |
+| **CRUD** | Create, Read, Update, Delete – basic operations for managing data in databases. |
+| **DB** | Database – structured data storage used by the system. |
+| **SP1** | Sprint 1 – indicates that a feature or requirement is planned for the first sprint of development. |
+| **Admin** | Administrator – a user with advanced permissions to manage the system. |
+| **Baneton** | The name of the bakery management system being developed in this project. |
+| **MoSCoW** | A prioritization technique: Must have, Should have, Could have, Won’t have (for now). |
+| **FR** | Functional Requirement – a specific function the system must perform.
 
 # 2. References
 
