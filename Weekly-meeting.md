@@ -1,4 +1,6 @@
 # WEEKLY 1: 25-07-2025
+![WhatsApp Image 2025-07-31 at 17 38 39_1b341f1e](https://github.com/user-attachments/assets/174b1159-222f-4096-8228-f02f5bbde3fe)
+
 **Alejandra Suarez Sepulveda**
 ---
 **What work did you complete last week?**
@@ -65,6 +67,8 @@
 ---
 
 # WEEKLY 2: 01-08-2025
+![WhatsApp Image 2025-07-31 at 17 38 39_1b341f1e](https://github.com/user-attachments/assets/33d14af0-dbef-44e8-bd84-e99d9a5a9dda)
+
 **Alejandra Suarez Sepulveda**
 ---
 **What work did you complete last week?**
