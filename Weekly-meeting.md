@@ -162,6 +162,27 @@
 
 ---
 
+
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+
+- We made some delivery points and advanced what sprint one did by distributing the points that each one was going to make.
+- The backlog was organized and the delivery format points were also made.
+
+
+**Are you facing any problem or issues?**
+
+- There were problems organizing the requirements that each one had.
+- There are problems with the backlog to be able to see who is responsible for each requirement.
+
+**What have you planned for this week?**
+
+- finish the delivery and be able to make the video
+- assemble everything from the requirements that was made
+
+---
+
 # WEEKLY 4: 15-08-2025  
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
