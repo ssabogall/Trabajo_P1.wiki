@@ -137,6 +137,31 @@
 ---
   
 # WEEKLY 3: 08-08-2025  
+
+![WhatsApp Image 2025-08-07 at 18 46 39_bdd71bd8](https://github.com/user-attachments/assets/4f0e4551-0dc7-4a0d-9880-dbca461557ad)
+
+**Santiago Sabogal Lozano**
+---
+
+**What work did you complete last week?**
+- Finalized the implementation of the new feature for [Project/Module Name].
+- Conducted testing and fixed critical bugs reported by QA.
+- Participated in team meetings and contributed to sprint planning.
+- Submitted documentation for the updated workflow and API changes.
+
+
+**Are you facing any problem or issues?**
+- Encountered some delays due to unclear requirements in one of the tasks. I’ve reached out to the product team for clarification.
+- Waiting on access permissions for a tool needed to move forward with deployment tasks.
+
+**What have you planned for this week?**
+- Start working on the integration of [next feature/task].
+- Continue collaboration with the QA team to close pending bugs.
+- Assist with code reviews and support teammates where needed.
+- Follow up on pending access and ensure blockers are resolved.
+
+---
+
 # WEEKLY 4: 15-08-2025  
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
