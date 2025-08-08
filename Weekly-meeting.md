@@ -183,6 +183,30 @@
 
 ---
 
+
+**Simón Martínez Gómez**
+---
+**What work did you complete last week?**
+
+- Wrote the models used inside the project. All of them are in the inventory app.
+- created the html, css and javascript used in the front of the product listing page
+- connected the elements in the data base with the html.
+- collected information about products in the store.
+- designed the ER model for the inventory and products listing.
+
+
+**Are you facing any problem or issues?**
+
+- there where problems assigning my issues in the github project
+
+**What have you planned for this week?**
+
+- creating new interfaces for the users and administaror of baneton.
+- making sure the data base has all the needed information about the products
+- designing the rest of the DB model
+
+---
+
 # WEEKLY 4: 15-08-2025  
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
