@@ -207,6 +207,32 @@ The system will not integrate with external platforms or third-party application
 - **US-05: Cross-Browser Compatibility**  
   The platform must be compatible with the most common browsers (Google Chrome, Firefox, Microsoft Edge, Safari), ensuring a consistent experience regardless of the user's environment.
 
+## 3.4 Constraints
+
+The following constraints define the technical and scope-related limits that must be respected during the development of the Baneton system. These are fixed conditions that ensure consistency in the project and align with the team’s current capabilities.
+
+- **Web browser access only**  
+  The system must be accessible exclusively through web browsers. Desktop or native mobile applications will not be developed at this stage.
+
+- **Use of specific technologies**  
+  The system must be developed using:
+  - **Python** as the main programming language.
+  - **Django** as the web framework for server-side logic.
+  - **MySQL** as a possible relational database engine.  
+  These tools were selected based on compatibility with the development environment and the team’s current level of experience.
+
+- **Single-language implementation**  
+  All user interface elements and documentation will be in **Spanish**, as the project is intended for local bakeries. Multilingual support will not be included at this stage.
+
+- **Limited deployment**  
+  The system will be deployed in a local or basic development environment. Production-grade hosting or deployment to cloud platforms is not planned for this phase.
+
+- **No integration with external systems**  
+  The system will operate independently and will not integrate with third-party applications, APIs, or legacy platforms.
+
+- **Academic and time limitations**  
+  Due to the academic context of the project and limited development time, only essential features will be implemented. Additional features are out of scope for this initial version.
+
 
 # DELIVERIES 2: Solutions desing and function preview
 # DELIVERIES 3: MPV
