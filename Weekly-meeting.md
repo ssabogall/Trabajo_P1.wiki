@@ -140,6 +140,9 @@
 
 ![WhatsApp Image 2025-08-07 at 18 46 39_bdd71bd8](https://github.com/user-attachments/assets/4f0e4551-0dc7-4a0d-9880-dbca461557ad)
 
+<img width="890" height="503" alt="imagen" src="https://github.com/user-attachments/assets/b0533d80-67b9-419f-8b7b-5a7e28e48979" />
+
+
 **Santiago Sabogal Lozano**
 ---
 
