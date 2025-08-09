@@ -235,15 +235,15 @@ The following constraints define the technical and scope-related limits that mus
 - **Academic and time limitations**  
   Due to the academic context of the project and limited development time, only essential features will be implemented. Additional features are out of scope for this initial version.
 
-### 3.5 Logical database requirements
+## 3.5 Logical database requirements
 
 
-### 3.6 Design constraints
+## 3.6 Design constraints
 
 
-## 4. Video
+# 4. Video
 
-## 5. Project management
+# 5. Project management
 
 
 # DELIVERIES 2: Solutions desing and function preview
