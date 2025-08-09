@@ -166,18 +166,18 @@ Alertas de bajo stock (visuales y sonoras).
 - Vista modular para cada función (ej. ventas, inventario, reportes).
 - Formularios emergentes (modales) para agregar o editar registros.
 ### 3.1.2 Database Interface
-#### ** Purpose:**
+#### **Purpose:**
 - Conectar la capa de negocio de Django con la base de datos PostgreSQL para almacenar y recuperar información de productos, ventas, inventario y pedidos.
-#### ** Inputs:**
+#### **Inputs:**
 - Consultas SQL generadas por el ORM de Django.
 - Inserción y actualización de datos de productos, ventas, inventario y usuarios.
-#### ** Outputs:**
+#### **Outputs:**
 - Listas de productos, reportes de ventas, historial de inventario.
 - Datos filtrados por fecha, producto o usuario.
 **### Data Formats:**
 - Estructura relacional en PostgreSQL.
 - Campos con tipos de datos definidos (texto, entero, decimal, fecha).
-#### ** Timing:**
+#### **Timing:**
 - Respuesta esperada < 2 segundos en operaciones comunes.
 ### 3.1.3 Communication Interface
 #### **Purpose:**
