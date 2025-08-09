@@ -207,6 +207,24 @@
 
 ---
 
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- I finished my part of Delivery 1.
+- I created my inventory work branch in Git.
+- I developed the inventory logic for: Finished products and raw materials.
+- I integrated the frontend to make the inventory page more attractive.
+- I connected the inventory to the database using Django and SQLite3 to display the data dynamically.
+
+**Are you facing any problem or issues?**
+- Initial problems with implementing the database in Django due to corrupted previous migrations.
+
+**What have you planned for this week?**
+- Prepare the project presentation for the first Sprint Review.
+- Integrate my branches with those of my colleagues to unify the project.
+- Perform inventory functionality tests after integration.
+
+
 # WEEKLY 4: 15-08-2025  
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
