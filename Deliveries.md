@@ -143,7 +143,7 @@ The system will not integrate with external platforms or third-party application
 # 3. Specific requirements
 ## 3.1 External interfaces
 ### 3.1.1 User Interface
-Purpose:
+#### **Purpose:**
 Permitir a los usuarios (cajeros, panaderos, administradores) interactuar con el sistema Baneton para registrar ventas, consultar inventario, gestionar pedidos y acceder a reportes.
 Inputs:
 - Registro o modificación de productos (nombre, precio, cantidad, imagen).
