@@ -142,7 +142,86 @@ The system will not integrate with external platforms or third-party application
 
 # 3. Specific requirements
 ## 3.1 External interfaces
+3.1.1 User Interface
+Purpose:
+Permitir a los usuarios (cajeros, panaderos, administradores) interactuar con el sistema Baneton para registrar ventas, consultar inventario, gestionar pedidos y acceder a reportes.
 
+Inputs:
+
+Registro o modificación de productos (nombre, precio, cantidad, imagen).
+
+Registro de ventas y pedidos de clientes.
+
+Actualización de inventario de materias primas y productos terminados.
+
+Búsqueda de productos.
+
+Outputs:
+
+Catálogo de productos con precio e imagen.
+
+Reportes de ventas diarios o históricos.
+
+Alertas de bajo stock (visuales y sonoras).
+
+Confirmaciones de pedidos.
+
+Valid Range / Tolerances:
+
+Datos obligatorios en formularios (validación de campos vacíos, tipos de datos).
+
+Valores numéricos positivos para cantidades y precios.
+
+Screen Formats / Organization:
+
+Diseño responsivo con Bootstrap/TailwindCSS.
+
+Pantallas separadas para catálogo, ventas, inventario y administración.
+
+Menú de navegación fijo con iconos y etiquetas claras.
+
+Window Formats:
+
+Vista modular para cada función (ej. ventas, inventario, reportes).
+
+Formularios emergentes (modales) para agregar o editar registros.
+
+3.1.2 Database Interface
+Purpose:
+Conectar la capa de negocio de Django con la base de datos PostgreSQL para almacenar y recuperar información de productos, ventas, inventario y pedidos.
+
+Inputs:
+
+Consultas SQL generadas por el ORM de Django.
+
+Inserción y actualización de datos de productos, ventas, inventario y usuarios.
+
+Outputs:
+
+Listas de productos, reportes de ventas, historial de inventario.
+
+Datos filtrados por fecha, producto o usuario.
+
+Data Formats:
+
+Estructura relacional en PostgreSQL.
+
+Campos con tipos de datos definidos (texto, entero, decimal, fecha).
+
+Timing:
+
+Respuesta esperada < 2 segundos en operaciones comunes.
+
+3.1.3 Communication Interface
+###**Purpose:**
+Facilitar el intercambio de información entre frontend y backend, y garantizar la seguridad en la transmisión de datos.
+###Protocol:
+- HTTP/HTTPS (preferentemente HTTPS).
+- API interna REST para comunicación entre la interfaz web y el servidor.
+- Data Formats:
+- JSON para envío y recepción de datos entre cliente y servidor.
+###**Relationships:**
+Vincula la Interfaz de Usuario con la Base de Datos a través del backend Django.
 
 ## 3.2 Functions
 ###  Sales and Reporting
