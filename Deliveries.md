@@ -182,7 +182,7 @@ Alertas de bajo stock (visuales y sonoras).
 3.1.3 Communication Interface
 ###**Purpose:**
 Facilitar el intercambio de información entre frontend y backend, y garantizar la seguridad en la transmisión de datos.
-###Protocol:
+**###Protocol:**
 - HTTP/HTTPS (preferentemente HTTPS).
 - API interna REST para comunicación entre la interfaz web y el servidor.
 - Data Formats:
