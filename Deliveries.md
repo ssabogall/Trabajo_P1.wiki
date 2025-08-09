@@ -61,13 +61,13 @@ While full accessibility isn’t the main focus yet, we’re taking steps in the
 
 This section outlines the technical, operational, and knowledge-based limitations that may affect the development and functionality of the **Baneton** system during its construction and implementation.
 
-### a) Regulatory Policies  
+- a) Regulatory Policies  
 There are currently no legal restrictions that prevent the development or use of the system within the intended environment. However, the system will remain simple and will not involve the handling of sensitive data or regulated features.
 
-### b) Hardware Limitations  
+- b) Hardware Limitations  
 The system will be developed as a web application accessible through modern browsers. No native versions for specific devices or operating systems will be created, and no local installation will be required.
 
-### c) Interfaces to Other Applications  
+- c) Interfaces to Other Applications  
 The system will not integrate with external platforms or third-party applications. All functionality will be internal and managed
 
 
