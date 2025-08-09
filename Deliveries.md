@@ -145,7 +145,7 @@ The system will not integrate with external platforms or third-party application
 
 
 ## 3.2 Functions
-##  Sales and Reporting
+###  Sales and Reporting
 
 | Code   | Functional Requirement |
 |--------|------------------------|
@@ -153,7 +153,7 @@ The system will not integrate with external platforms or third-party application
 | FN-13 | The Baneton web app shall provide administrators with the ability to view summarized daily information. |
 | FN-14 | The Baneton web app shall provide administrators with the ability to view any previous day sales information. |
 
-##  Product Display and Catalog
+###  Product Display and Catalog
 
 | Code   | Functional Requirement |
 |--------|------------------------|
@@ -161,27 +161,27 @@ The system will not integrate with external platforms or third-party application
 | FN-03 | The Baneton web app shall provide users with the ability to view current and updated prices of all available products. |
 | FN-12 | The Baneton web app shall show the corresponding image for each product while displaying product information. |
 
-##   Inventory and Stock Control
+###   Inventory and Stock Control
 
 | Code   | Functional Requirement |
 |--------|------------------------|
 | FN-04 | The Baneton web app shall track all inventory changes between raw materials and finished products. |
 | FN-05 | The Baneton web app shall notify the administrator with a visual and/or sound alert when any product or raw material reaches its minimum threshold. |
 
-##  Orders and Customer Interaction
+###  Orders and Customer Interaction
 
 | Code   | Functional Requirement |
 |--------|------------------------|
 | FN-06 | The Baneton web app shall provide users with the ability to complete and submit an online order form for processing and delivery. |
 | FN-11 | The Baneton web app shall provide users with the ability to search for desired products during product browsing. |
 
-##  Admin Features
+###  Admin Features
 
 | Code   | Functional Requirement |
 |--------|------------------------|
 | FN-10 | The Baneton web app shall provide administrators with the ability to access a dedicated administrative interface while logged in. |
 
-##  Database and Backend Preparation
+###  Database and Backend Preparation
 
 | Code   | Functional Requirement |
 |--------|------------------------|
