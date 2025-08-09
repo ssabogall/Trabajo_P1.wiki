@@ -287,7 +287,6 @@ Vincula la Interfaz de Usuario con la Base de Datos a través del backend Django
   The platform must be compatible with the most common browsers (Google Chrome, Firefox, Microsoft Edge, Safari), ensuring a consistent experience regardless of the user's environment.
 
 
-## 3.4 Performance requirements
 ## 3.4 Constraints
 
 The following constraints define the technical and scope-related limits that must be respected during the development of the Baneton system. These are fixed conditions that ensure consistency in the project and align with the team’s current capabilities.
@@ -313,11 +312,6 @@ The following constraints define the technical and scope-related limits that mus
 
 - **Academic and time limitations**  
   Due to the academic context of the project and limited development time, only essential features will be implemented. Additional features are out of scope for this initial version.
-
-## 3.5 Logical database requirements
-
-
-## 3.6 Design constraints
 
 
 # 4. Video
