@@ -1,5 +1,5 @@
 # WEEKLY 1: 25-07-2025
-![WhatsApp Image 2025-07-31 at 17 38 39_1b341f1e](https://github.com/user-attachments/assets/174b1159-222f-4096-8228-f02f5bbde3fe)
+<img width="980" height="550" alt="imagen" src="https://github.com/user-attachments/assets/a01d55ff-2a2f-494a-85f4-7a9c39a66715" />
 
 **Alejandra Suarez Sepulveda**
 ---
