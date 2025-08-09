@@ -31,7 +31,7 @@ Baneton is intended to be accessible through any modern browser and will be full
 
 Baneton is built for the real people working in small and medium-sized bakeries — the ones handling daily sales, checking inventory, managing deliveries, or keeping everything running smoothly. These users come from different backgrounds, and not all of them are comfortable with digital tools. That’s why it’s important to make the system feel easy, familiar, and useful to everyone who uses it.
 
-### Who Will Use Baneton?
+#### Who Will Use Baneton?
 
 **Bakery Owners**  
 They're usually in charge of everything — from sales to inventory to staff. Some are used to using technology, while others might still rely on paper or WhatsApp. That’s why Baneton needs to be simple and intuitive, helping them get the job done without adding complexity.
@@ -42,7 +42,7 @@ These are the people using Baneton throughout the day — to enter sales, check 
 **Administrators (Managers or Assistants)**  
 Some bakeries may have someone more tech-savvy handling reports, updating products, or managing access. These users might explore more advanced features, so we give them the tools they need without overwhelming the interface.
 
-### Things We’re Considering for Better Usability
+#### Things We’re Considering for Better Usability
 
 **Education and Background**  
 Our users come from all kinds of educational backgrounds. Some finished high school, others may have business degrees. Either way, the system should avoid jargon and speak their language — clean, simple, and clear.
