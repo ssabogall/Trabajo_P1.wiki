@@ -15,7 +15,7 @@ Baneton is an independent, web-based platform designed to centralize and simplif
 
 The system is built using Django for the backend and business logic, Bootstrap for a responsive and accessible frontend UI, and PostgreSQL as the database engine to manage dynamic data like inventory, products, sales records, and orders. GitHub is used for version control, allowing collaborative development and tracking of all source code changes.
 
-The most important interaction is between Django and PostgreSQL: Django processes business logic and interfaces with the database to manage system state and respond to user actions. Bootstrap structures and styles the frontend, ensuring usability and consistency across devices.
+The most important interaction is between Django and sqlite3: Django processes business logic and interfaces with the database to manage system state and respond to user actions. Bootstrap structures and styles the frontend, ensuring usability and consistency across devices.
 
 Baneton is intended to be accessible through any modern browser and will be fully responsive to mobile devices, enabling bakery staff to manage operations from phones, tablets, or desktops.
 
