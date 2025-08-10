@@ -265,7 +265,7 @@ The following constraints define the technical and scope-related limits that mus
   The system must be developed using:
   - **Python** as the main programming language.
   - **Django** as the web framework for server-side logic.
-  - **MySQL** as a possible relational database engine.  
+  - **SQLITE3** as a possible relational database engine.  
   These tools were selected based on compatibility with the development environment and the team’s current level of experience.
 
 - **Single-language implementation**  
