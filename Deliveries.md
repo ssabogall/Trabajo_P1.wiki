@@ -113,9 +113,6 @@ The system will not integrate with external platforms or third-party application
    - **Django REST Framework** – Tool for building RESTful APIs.  
      [https://www.django-rest-framework.org](https://www.django-rest-framework.org)
 
-   - **PostgreSQL** – Relational database used to store application data.  
-      [https://www.postgresql.org/docs/](https://www.postgresql.org/docs/)
-
    - **Bootstrap** – CSS framework for responsive UI design.  
       [https://getbootstrap.com/](https://getbootstrap.com/)
 
