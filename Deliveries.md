@@ -287,10 +287,14 @@ The following constraints define the technical and scope-related limits that mus
 
 https://drive.google.com/file/d/1zHOaBqmL5ISe7uCJNFuKOF7MEraqFS3B/view?usp=sharing
 
+
 # 5. Project management
 
 https://github.com/ssabogall/Trabajo_P1
+
 <img width="245" height="624" alt="imagen" src="https://github.com/user-attachments/assets/2810849b-f54b-4d35-940a-a929a900c3cb" />
+<img width="243" height="632" alt="imagen" src="https://github.com/user-attachments/assets/36c53353-2ea8-488d-8ad1-01586fd53dbf" />
+
 
 
 
