@@ -225,7 +225,10 @@
 - Integrate my branches with those of my colleagues to unify the project.
 - Perform inventory functionality tests after integration.
 
-# WEEKLY 4: 15-08-2025  
+# WEEKLY 4: 15-08-2025
+
+<img width="965" height="486" alt="imagen" src="https://github.com/user-attachments/assets/57597369-0c54-401d-a214-9ad2487311e5" />
+  
 
 **Carlos David Sanchez Soto**
 ---
