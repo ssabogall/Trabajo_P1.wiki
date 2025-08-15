@@ -225,8 +225,21 @@
 - Integrate my branches with those of my colleagues to unify the project.
 - Perform inventory functionality tests after integration.
 
-
 # WEEKLY 4: 15-08-2025  
+
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+- The missing part of the code is completed and joined with the main
+- Delivery 1 was finished being fixed according to the teachers' corrections.
+
+**Are you facing any problem or issues?**
+- When trying to integrate the code that each one made, there were conflicts with the merge.
+- In addition, there was a bit of disorganization on the part of the team.
+
+**What have you planned for this week?**
+- Look at what will be done in Sprint 2 and know what things will begin to be done, such as the requirements and others.
+
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
 # WEEKLY 7: 05-09-2025  
