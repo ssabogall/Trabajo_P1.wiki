@@ -245,10 +245,17 @@
 **Alejandra Suarez Sepulveda**
 ---
 **What work did you complete last week?**
+- Taking into account the teacher's corrections for the assignment, check that the assignment was complete.
+- I finished developing my two requirements, the inventory part and the administrator view for editing raw materials.
+- I integrated my branch with the other branches in the main.
+- I resolved the conflicts that arose with the merge.
 
 **Are you facing any problem or issues?**
+- When making the mixture, various conflicts arose.
+- Problems with timely integration meant that we left the mixture until too late.
 
 **What have you planned for this week?**
+- Plan for sprint 2, taking into account delivery, requirements, and organization within the team.
 
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
