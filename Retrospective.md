@@ -25,3 +25,8 @@
 - Failing to set delivery dates for each requirement.
 - Not communicating progress or issues.
 - Leaving tasks until the last minute.
+
+
+# Retrospective Sprint 2:
+# Retrospective Sprint 3:
+# Retrospective Sprint 4:
