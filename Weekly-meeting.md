@@ -240,6 +240,16 @@
 **What have you planned for this week?**
 - Look at what will be done in Sprint 2 and know what things will begin to be done, such as the requirements and others.
 
+---
+
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+
+**Are you facing any problem or issues?**
+
+**What have you planned for this week?**
+
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
 # WEEKLY 7: 05-09-2025  
