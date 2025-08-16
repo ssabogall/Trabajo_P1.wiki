@@ -260,9 +260,7 @@
 **What have you planned for this week?**
 - Plan for sprint 2, taking into account delivery, requirements, and organization within the team.
 
-Santiago Sabogal Lozano
-
-**Alejandra Suarez Sepulveda**
+**Santiago Sabogal Lozano**
 ---
 **What work did you complete last week?**
 - I helped with the integration of the missing code into the main branch.
