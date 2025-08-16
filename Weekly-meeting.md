@@ -260,6 +260,24 @@
 **What have you planned for this week?**
 - Plan for sprint 2, taking into account delivery, requirements, and organization within the team.
 
+Santiago Sabogal Lozano
+
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- I helped with the integration of the missing code into the main branch.
+- I collaborated on fixing Delivery 1 according to the teacher’s feedback.
+- I supported the process of merging branches and resolving conflicts.
+
+**Are you facing any problem or issues?**
+- There were conflicts when merging the code from different branches.
+- The team experienced some disorganization that delayed integration
+
+**What have you planned for this week?**
+- Participate in the planning of Sprint 2.
+- Review the requirements that need to be started and help organize the team’s tasks
+
+---
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
 # WEEKLY 7: 05-09-2025  
