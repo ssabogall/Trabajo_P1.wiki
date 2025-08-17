@@ -276,6 +276,21 @@
 - Review the requirements that need to be started and help organize the team’s tasks
 
 ---
+
+**Simón Martínez Gómez**
+---
+**What work did you complete last week?**
+- i did the implementation of a pos system for the banetón store.
+- implemented the tamplate created by Alejandro into the remaining html pages.
+
+**Are you facing any problem or issues?**
+- There where some problems integrating the code of all the members int he team
+
+**What have you planned for this week?**
+- implement a new structure for the project development
+- keep working on the integrations of the pos system into the rest of the apps in django.
+
+---
 # WEEKLY 5: 22-08-2025  
 # WEEKLY 6: 29-08-2025  
 # WEEKLY 7: 05-09-2025  
