@@ -291,7 +291,10 @@
 - keep working on the integrations of the pos system into the rest of the apps in django.
 
 ---
-# WEEKLY 5: 22-08-2025  
+# WEEKLY 5: 22-08-2025
+
+<img width="721" height="539" alt="image" src="https://github.com/user-attachments/assets/76666ca6-4d35-445e-9391-1b4274d6b826" />
+  
 
 **Carlos David Sanchez Soto**
 ---
