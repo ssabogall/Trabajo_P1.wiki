@@ -292,6 +292,26 @@
 
 ---
 # WEEKLY 5: 22-08-2025  
+
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+
+- We complete the delivery review and look at what we can improve for the next sprint.
+- We asked the questions they asked us about the work review.
+
+
+**Are you facing any problem or issues?**
+
+- It's just not clear how we're going to organize ourselves for this next sprint.
+
+**What have you planned for this week?**
+
+- Carry out the requirements that we discussed in the meeting and that we organized in Excel
+- organize the requirements of the sales side
+- organize the implementation of the requirements
+
+---
 # WEEKLY 6: 29-08-2025  
 # WEEKLY 7: 05-09-2025  
 # WEEKLY 8: 12-09-2025  
