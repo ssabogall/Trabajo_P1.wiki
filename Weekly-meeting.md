@@ -332,7 +332,20 @@
 - Organize the requirements for Sprint 2 using the corresponding template and add them to the backlog.
 - Assign the requirements to my colleagues.
 
+**Santiago Sabogal Lozano**
+---
+**What work did you complete last week?**
+- I participated in the first Sprint 1 review, where we presented the work we had done and concluded Sprint 1.
+- I took part in the retrospective, where I clarified concerns and shared aspects that I was not satisfied with, proposing improvements for Sprint 2.
 
+**Are you facing any problem or issues?**
+- During the retrospective meeting, I had connectivity issues because I was out of town.
+- In Sprint 1, difficulties arose due to a lack of commitment and communication within the team, which was discussed in the retrospective so that we could work on it going forward.
+
+**What have you planned for this week?**
+- Start planning Sprint 2.
+- Organize the requirements for Sprint 2 using the corresponding template and add them to the backlog.
+- Assign the requirements to my colleagues.
 ---
 # WEEKLY 6: 29-08-2025  
 # WEEKLY 7: 05-09-2025  
