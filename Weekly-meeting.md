@@ -347,7 +347,23 @@
 - Organize the requirements for Sprint 2 using the corresponding template and add them to the backlog.
 - Assign the requirements to my colleagues.
 ---
-# WEEKLY 6: 29-08-2025  
+# WEEKLY 6: 29-08-2025
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- Participate in planning for sprint 2.
+- Assist in organizing the backlog for sprint 2.   
+- Assign my project teammates their corresponding requirements.
+
+**Are you facing any problem or issues?**
+- We had some problems with a lack of commitment at our weekly meetings.
+
+**What have you planned for this week?**
+- Start developing my requirements.
+- Look at the corresponding deliverable for sprint 2.
+- Start my part of the deliverable for sprint 2. In my case, I will be in charge of the mockups and of correctly reviewing the deployment diagram that we already made in class.
+
+  
 # WEEKLY 7: 05-09-2025  
 # WEEKLY 8: 12-09-2025  
 # WEEKLY 9: 19-09-2025  
