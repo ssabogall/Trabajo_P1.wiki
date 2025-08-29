@@ -363,6 +363,21 @@
 - Look at the corresponding deliverable for sprint 2.
 - Start my part of the deliverable for sprint 2. In my case, I will be in charge of the mockups and of correctly reviewing the deployment diagram that we already made in class.
 
+**Simón Martínez Gómez*
+---
+**What work did you complete last week?**
+- Participate in planning for sprint 2.
+- Separated the Producto and POS app.
+- Started the creation of the data base diagram
+
+**Are you facing any problem or issues?**
+- 
+
+**What have you planned for this week?**
+- Start developing my requirements.
+- finish the development of the Data base diagram
+- end some faulty functionalities in POS application
+
   
 # WEEKLY 7: 05-09-2025  
 # WEEKLY 8: 12-09-2025  
