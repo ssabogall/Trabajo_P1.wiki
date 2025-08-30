@@ -394,6 +394,26 @@
 **What have you planned for this week?**
 - Participate in the planning of Sprint 2.
 - Review the requirements that need to be started and help organize the team’s tasks
+
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+
+- we organize the backlog
+- We organized well the requirements that we are going to do and we also made the diagram
+
+
+**Are you facing any problem or issues?**
+
+- organizational problems
+
+
+**What have you planned for this week?**
+
+- begin to carry out the requirements that were placed on each of us
+
+---
+
   
 # WEEKLY 7: 05-09-2025  
 # WEEKLY 8: 12-09-2025  
