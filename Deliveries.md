@@ -296,5 +296,10 @@ https://github.com/ssabogall/Trabajo_P1
 
 
 # DELIVERIES 2: Solutions desing and function preview
+Data diagram
+<img width="739" height="725" alt="image" src="https://github.com/user-attachments/assets/dba3fcdd-051c-4138-b74d-1929b36a84ce" />
+Deployment diagram
+<img width="1086" height="516" alt="image" src="https://github.com/user-attachments/assets/c9ec0acd-2126-4bf4-8a7e-5cca3adfd3bd" />
+
 # DELIVERIES 3: MPV
 # DELIVERIES 3: MPV + Documentation
