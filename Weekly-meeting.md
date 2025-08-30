@@ -386,6 +386,14 @@
 - Participate in planning for sprint 2.
 - Assist in organizing the backlog for sprint 2.   
 - Assign my project teammates their corresponding requirements.
+
+**Are you facing any problem or issues?**
+- There were conflicts when merging the code from different branches.
+- The team experienced some disorganization that delayed integration
+
+**What have you planned for this week?**
+- Participate in the planning of Sprint 2.
+- Review the requirements that need to be started and help organize the team’s tasks
   
 # WEEKLY 7: 05-09-2025  
 # WEEKLY 8: 12-09-2025  
