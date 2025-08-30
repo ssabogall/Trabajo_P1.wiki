@@ -348,6 +348,8 @@
 - Assign the requirements to my colleagues.
 ---
 # WEEKLY 6: 29-08-2025
+![WhatsApp Image 2025-08-29 at 23 18 49_e73a4a68](https://github.com/user-attachments/assets/e6bb01e0-2435-48a8-956e-2e39fce32910)
+
 **Alejandra Suarez Sepulveda**
 ---
 **What work did you complete last week?**
@@ -378,6 +380,12 @@
 - finish the development of the Data base diagram
 - end some faulty functionalities in POS application
 
+**Santiago Sabogal Lozano**
+---
+**What work did you complete last week?**
+- Participate in planning for sprint 2.
+- Assist in organizing the backlog for sprint 2.   
+- Assign my project teammates their corresponding requirements.
   
 # WEEKLY 7: 05-09-2025  
 # WEEKLY 8: 12-09-2025  
