@@ -27,3 +27,11 @@ https://miro.com/welcomeonboard/OG83Y2tObTNodEZXN1VNTWZLem0wSlVKVXJKU2RpNGRuaTQ0
 <img width="474" height="264" alt="imagen" src="https://github.com/user-attachments/assets/7d823384-9df4-48fa-9cd5-ed0046660444" />
 
 Link: https://eafit-my.sharepoint.com/:x:/g/personal/ssabogall_eafit_edu_co/EdexGg35IzJOjr8u-EttFRQBV71mQ-K_Jfi3-N28jyUKng?e=6ieWwS
+
+
+
+# 4. Diagramas
+## Proceses Diagram
+## Services Diagram 
+## Component Diagram
+<img width="925" height="457" alt="image" src="https://github.com/user-attachments/assets/0ce43260-e73f-41a8-b137-b57d56ac18a7" />
