@@ -301,5 +301,8 @@ https://github.com/ssabogall/Trabajo_P1
 
 <img width="1086" height="516" alt="image" src="https://github.com/user-attachments/assets/c9ec0acd-2126-4bf4-8a7e-5cca3adfd3bd" />
 
+<img width="925" height="457" alt="image" src="https://github.com/user-attachments/assets/b32bb61b-0b01-4255-b419-dfd2e66ef369" />
+
+
 # DELIVERIES 3: MPV
 # DELIVERIES 3: MPV + Documentation
