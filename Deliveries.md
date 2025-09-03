@@ -296,13 +296,27 @@ https://github.com/ssabogall/Trabajo_P1
 
 
 # DELIVERIES 2: Solutions desing and function preview
-
+# 1. Architecture & Data
+## 1.1. Deployment Diagram
 <img width="739" height="725" alt="image" src="https://github.com/user-attachments/assets/dba3fcdd-051c-4138-b74d-1929b36a84ce" />
 
+## 1.2. Component Diagram
 <img width="1086" height="516" alt="image" src="https://github.com/user-attachments/assets/c9ec0acd-2126-4bf4-8a7e-5cca3adfd3bd" />
 
+## 1.3. Data Model
 <img width="925" height="457" alt="image" src="https://github.com/user-attachments/assets/b32bb61b-0b01-4255-b419-dfd2e66ef369" />
 
+
+# 2. Mockups
+
+
+# 3. Repository
+
+
+# 4. Video
+
+
+# 5. Project management
 
 # DELIVERIES 3: MPV
 # DELIVERIES 3: MPV + Documentation
