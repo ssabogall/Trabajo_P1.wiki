@@ -365,7 +365,7 @@
 - Look at the corresponding deliverable for sprint 2.
 - Start my part of the deliverable for sprint 2. In my case, I will be in charge of the mockups and of correctly reviewing the deployment diagram that we already made in class.
 
-**Simón Martínez Gómez*
+**Simón Martínez Gómez**
 ---
 **What work did you complete last week?**
 - Participate in planning for sprint 2.
