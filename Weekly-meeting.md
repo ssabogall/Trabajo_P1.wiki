@@ -413,9 +413,25 @@
 - begin to carry out the requirements that were placed on each of us
 
 ---
-
   
 # WEEKLY 7: 05-09-2025  
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- Finished the development of my assigned requirements.
+- Designed the application mockups.
+- Completed Deliverable 2.
+- Recorded the Sprint 2 video.
+
+**Are you facing any problem or issues?**
+- No issues or blockers at the moment.
+
+**What have you planned for this week?**
+- Prepare for the Sprint 2 presentation.
+- Fine-tune development details with the team.
+- Work on merging branches into the main project.
+
+
 # WEEKLY 8: 12-09-2025  
 # WEEKLY 9: 19-09-2025  
 # WEEKLY 10: 26-09-2025  
