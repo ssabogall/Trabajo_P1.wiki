@@ -309,7 +309,8 @@ https://github.com/ssabogall/Trabajo_P1
 
 
 # 2. Mockups
-
+<img width="328" height="336" alt="image" src="https://github.com/user-attachments/assets/a9423619-4273-454a-97e8-5e9639932ca1" />
+https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content=DAGyQDTADsc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 # 3. Repository
 
