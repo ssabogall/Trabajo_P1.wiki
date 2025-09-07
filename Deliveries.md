@@ -309,12 +309,12 @@ https://github.com/ssabogall/Trabajo_P1
 
 
 # 2. Mockups
-<img width="524" height="518" alt="image" src="https://github.com/user-attachments/assets/90ac6d8f-bb6b-4dc4-808c-5b739cc05d09" />
-<img width="787" height="521" alt="image" src="https://github.com/user-attachments/assets/2a4227f3-5fd4-4726-a613-478f3bee282b" />
+
 <img width="1161" height="526" alt="image" src="https://github.com/user-attachments/assets/7b10f4e9-7eec-42c1-9f2e-22ae848b73a1" />
+<img width="787" height="521" alt="image" src="https://github.com/user-attachments/assets/2a4227f3-5fd4-4726-a613-478f3bee282b" />
+<img width="524" height="518" alt="image" src="https://github.com/user-attachments/assets/90ac6d8f-bb6b-4dc4-808c-5b739cc05d09" />
 
-
-<img width="328" height="336" alt="image" src="https://github.com/user-attachments/assets/a9423619-4273-454a-97e8-5e9639932ca1" />
+Link to mockups on Canva:
 https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content=DAGyQDTADsc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 # 3. Repository
