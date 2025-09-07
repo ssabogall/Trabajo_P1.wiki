@@ -301,7 +301,7 @@ https://github.com/ssabogall/Trabajo_P1
 <img width="1086" height="516" alt="image" src="https://github.com/user-attachments/assets/c9ec0acd-2126-4bf4-8a7e-5cca3adfd3bd" />
 
 ## 1.2. Component Diagram
-<img width="925" height="457" alt="image" src="https://github.com/user-attachments/assets/b32bb61b-0b01-4255-b419-dfd2e66ef369" />
+<img width="1041" height="562" alt="image" src="https://github.com/user-attachments/assets/814910d1-6904-41cd-b901-4a8d5d6e84b7" />
 
 ## 1.3. Data Model
 <img width="851" height="647" alt="image" src="https://github.com/user-attachments/assets/127464e6-4c0e-4db2-86e3-911ea76d1991" />
