@@ -415,6 +415,8 @@
 ---
   
 # WEEKLY 7: 05-09-2025  
+![WhatsApp Image 2025-09-07 at 13 15 20_043c0461](https://github.com/user-attachments/assets/7b8ab644-95bb-47c0-803b-218ce1e77b11)
+
 **Alejandra Suarez Sepulveda**
 ---
 **What work did you complete last week?**
@@ -431,6 +433,20 @@
 - Fine-tune development details with the team.
 - Work on merging branches into the main project.
 
+**Santiago Sabogal Lozano**
+---
+**What work did you complete last week?**
+- Finished the development of my assigned requirements.
+- Designed the diagrmas.
+- Completed Deliverable 2.
+- Recorded the Sprint 2 video.
+
+**Are you facing any problem or issues?**
+- No issues or blockers at the moment.
+
+**What have you planned for this week?**
+- Prepare for the Sprint 2 presentation.
+- Work on merging branches into the main project.
 
 # WEEKLY 8: 12-09-2025  
 # WEEKLY 9: 19-09-2025  
