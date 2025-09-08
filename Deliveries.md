@@ -304,8 +304,7 @@ https://github.com/ssabogall/Trabajo_P1
 <img width="1041" height="562" alt="image" src="https://github.com/user-attachments/assets/814910d1-6904-41cd-b901-4a8d5d6e84b7" />
 
 ## 1.3. Data Model
-<img width="851" height="647" alt="image" src="https://github.com/user-attachments/assets/127464e6-4c0e-4db2-86e3-911ea76d1991" />
-<img width="1382" height="296" alt="image" src="https://github.com/user-attachments/assets/5d01506f-f9df-445c-b132-ff20d0140af5" />
+<img width="1356" height="598" alt="image" src="https://github.com/user-attachments/assets/3cbebc5e-6be3-49d2-94d5-a3a684f4bf6e" />
 
 
 
