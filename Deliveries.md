@@ -318,11 +318,12 @@ Link to mockups on Canva:
 https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content=DAGyQDTADsc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 # 3. Repository
-
+- https://github.com/ssabogall/Trabajo_P1/tree/main
 
 # 4. Video
 
-Video youtube: https://youtu.be/gknX2cEiSpI
+## Video youtube: 
+- https://youtu.be/gknX2cEiSpI
 
 
 # 5. Project management
