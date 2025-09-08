@@ -298,7 +298,8 @@ https://github.com/ssabogall/Trabajo_P1
 # DELIVERIES 2: Solutions desing and function preview
 # 1. Architecture & Data
 ## 1.1. Deployment Diagram
-<img width="1086" height="516" alt="image" src="https://github.com/user-attachments/assets/c9ec0acd-2126-4bf4-8a7e-5cca3adfd3bd" />
+![WhatsApp Image 2025-09-08 at 9 01 40 AM](https://github.com/user-attachments/assets/dabd2e95-1193-428f-9e1f-b1700832adfe)
+
 
 ## 1.2. Component Diagram
 <img width="1041" height="562" alt="image" src="https://github.com/user-attachments/assets/814910d1-6904-41cd-b901-4a8d5d6e84b7" />
