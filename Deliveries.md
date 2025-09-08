@@ -318,7 +318,7 @@ Link to mockups on Canva:
 https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content=DAGyQDTADsc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 
 # 3. Repository
-- https://github.com/ssabogall/Trabajo_P1/tree/main
+- https://github.com/ssabogall/Trabajo_P1.git
 
 # 4. Video
 
