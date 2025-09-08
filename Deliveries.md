@@ -327,6 +327,8 @@ https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content
 
 
 # 5. Project management
+<img width="366" height="325" alt="imagen" src="https://github.com/user-attachments/assets/7f263ee5-f559-4aee-bc69-9808f2f16b3e" />
+
 
 # DELIVERIES 3: MPV
 # DELIVERIES 3: MPV + Documentation
