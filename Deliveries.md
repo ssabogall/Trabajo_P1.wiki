@@ -322,6 +322,8 @@ https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content
 
 # 4. Video
 
+Video youtube: https://youtu.be/gknX2cEiSpI
+
 
 # 5. Project management
 
