@@ -449,6 +449,10 @@
 - Work on merging branches into the main project.
 
 # WEEKLY 8: 12-09-2025  
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/74f55cf3-b751-4c91-b5f7-6d2e0c188b11" />
+
+
+
 # WEEKLY 9: 19-09-2025  
 # WEEKLY 10: 26-09-2025  
 # WEEKLY 11: 03-10-2025  
