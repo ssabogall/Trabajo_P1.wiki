@@ -449,7 +449,7 @@
 - Work on merging branches into the main project.
 
 # WEEKLY 8: 12-09-2025  
-
+<img width="1366" height="768" alt="Captura de pantalla 2025-09-12 162351" src="https://github.com/user-attachments/assets/9c9877a9-7eef-4ef8-8ea7-109d50613236" />
 
 
 
