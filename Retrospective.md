@@ -28,5 +28,22 @@
 
 
 # Retrospective Sprint 2:
+## Continue (Best Practices)
+- Delivering requirements on time for optimal progress alignment
+- Planning and assigning responsibilities each week
+- Communicating to understand our commitments 
+
+## Start (Process Improvements)
+- Be more responsible with meetings, gatherings, and commitments.
+- Let others know if you cannot fulfill a commitment and discuss how to resolve the issue.
+- Review the activities carried out by others to confirm whether they are right or wrong.
+- Weekly progress review meetings.
+
+## Stop (Process Problems & Bottlenecks)
+- Neglecting to prioritize requirements.
+- Leaving everything to the last minute.
+- Making progress without taking into account the work of others.
+- Canceling meetings at the last minute or making excuses without arranging another meeting time. 
+
 # Retrospective Sprint 3:
 # Retrospective Sprint 4:
