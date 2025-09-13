@@ -448,10 +448,44 @@
 - Prepare for the Sprint 2 presentation.
 - Work on merging branches into the main project.
 
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+
+- the working merge was done so that everything works together
+- The final touches were finished on the deliveries and the graphics they contained.
+
+
+**Are you facing any problem or issues?**
+
+- some problems when merging with some things
+
+**What have you planned for this week?**
+
+- finish adjusting what will be said in the presentation
+- look at what things were done well or badly in this sprint
+- complete the document that was left with the questions
+
+
 # WEEKLY 8: 12-09-2025  
 <img width="1366" height="768" alt="Captura de pantalla 2025-09-12 162351" src="https://github.com/user-attachments/assets/9c9877a9-7eef-4ef8-8ea7-109d50613236" />
 
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
 
+- The entire code was merged to make it work properly.
+- The things to say at the exhibition were finally organized.
+
+
+**Are you facing any problem or issues?**
+
+- the disorganization of some meetings
+
+**What have you planned for this week?**
+
+- start organizing meetings better
+- think about what to do for sprint 3
 
 # WEEKLY 9: 19-09-2025  
 # WEEKLY 10: 26-09-2025  
