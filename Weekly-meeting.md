@@ -505,6 +505,8 @@
 <img width="1919" height="1079" alt="Captura de pantalla 2025-09-30 171225" src="https://github.com/user-attachments/assets/7ee051d6-e88a-41f9-8d88-f462e4f3798d" />
 
 # WEEKLY 10: 26-09-2025  
+<img width="1009" alt="imagen" src="https://github.com/user-attachments/assets/1c576a5d-d350-4dd9-8b38-b6e7ea798ee1" />
+
 # WEEKLY 11: 03-10-2025  
 # WEEKLY 12: 10-10-2025  
 # WEEKLY 13: 17-10-2025  
