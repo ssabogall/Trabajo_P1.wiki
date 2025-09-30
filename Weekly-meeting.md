@@ -487,6 +487,20 @@
 - start organizing meetings better
 - think about what to do for sprint 3
 
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- I met with my team to discuss Sprint 2.
+- I participated in the retrospective, where we analyzed how we did, the positives, and what we need to improve.
+
+**Are you facing any problem or issues?**
+- I haven't had any major technical problems.
+
+**What have you planned for this week?**
+- Start planning Sprint 3.
+- Define the roles of each team member.
+- Divide and assign tasks for this new sprint. 
+
 # WEEKLY 9: 19-09-2025 
 <img width="1919" height="1079" alt="Captura de pantalla 2025-09-30 171225" src="https://github.com/user-attachments/assets/7ee051d6-e88a-41f9-8d88-f462e4f3798d" />
 
