@@ -487,7 +487,8 @@
 - start organizing meetings better
 - think about what to do for sprint 3
 
-# WEEKLY 9: 19-09-2025  
+# WEEKLY 9: 19-09-2025 
+![Captura de pantalla 2025-09-30 171225](https://github.com/user-attachments/assets/7b8ab644-95bb-47c0-803b-218ce1e77b11) 
 # WEEKLY 10: 26-09-2025  
 # WEEKLY 11: 03-10-2025  
 # WEEKLY 12: 10-10-2025  
