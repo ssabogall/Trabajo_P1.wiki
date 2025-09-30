@@ -1,5 +1,5 @@
 # WEEKLY 1: 25-07-2025
-<img width="980" height="550" alt="imagen" src="https://github.com/user-attachments/assets/a01d55ff-2a2f-494a-85f4-7a9c39a66715" />
+<img width="980" alt="imagen" src="https://github.com/user-attachments/assets/a01d55ff-2a2f-494a-85f4-7a9c39a66715" />
 
 **Alejandra Suarez Sepulveda**
 ---
@@ -138,7 +138,7 @@
   
 # WEEKLY 3: 07-08-2025
 
-<img width="890" height="503" alt="imagen" src="https://github.com/user-attachments/assets/b0533d80-67b9-419f-8b7b-5a7e28e48979" />
+<img width="890" alt="imagen" src="https://github.com/user-attachments/assets/b0533d80-67b9-419f-8b7b-5a7e28e48979" />
 
 
 **Santiago Sabogal Lozano**
@@ -227,7 +227,7 @@
 
 # WEEKLY 4: 15-08-2025
 
-<img width="965" height="486" alt="imagen" src="https://github.com/user-attachments/assets/57597369-0c54-401d-a214-9ad2487311e5" />
+<img width="965" alt="imagen" src="https://github.com/user-attachments/assets/57597369-0c54-401d-a214-9ad2487311e5" />
   
 
 **Carlos David Sanchez Soto**
@@ -293,7 +293,7 @@
 ---
 # WEEKLY 5: 22-08-2025
 
-<img width="721" height="539" alt="image" src="https://github.com/user-attachments/assets/76666ca6-4d35-445e-9391-1b4274d6b826" />
+<img width="721" alt="image" src="https://github.com/user-attachments/assets/76666ca6-4d35-445e-9391-1b4274d6b826" />
   
 
 **Carlos David Sanchez Soto**
@@ -468,7 +468,7 @@
 
 
 # WEEKLY 8: 12-09-2025  
-<img width="1366" height="768" alt="Captura de pantalla 2025-09-12 162351" src="https://github.com/user-attachments/assets/9c9877a9-7eef-4ef8-8ea7-109d50613236" />
+<img width="1366" alt="Captura de pantalla 2025-09-12 162351" src="https://github.com/user-attachments/assets/9c9877a9-7eef-4ef8-8ea7-109d50613236" />
 
 **Carlos David Sanchez Soto**
 ---
@@ -502,10 +502,40 @@
 - Divide and assign tasks for this new sprint. 
 
 # WEEKLY 9: 19-09-2025 
-<img width="1919" height="1079" alt="Captura de pantalla 2025-09-30 171225" src="https://github.com/user-attachments/assets/7ee051d6-e88a-41f9-8d88-f462e4f3798d" />
+<img width="320" alt="imagen" src="https://github.com/user-attachments/assets/10fe9cd1-0e0a-4ad6-a8fe-5ec0cf281be1" />
+
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- Last week we participated in the final delivery of sprint 2.
+- We presented the review where we showed the team's progress.
+- I also participated in the retrospective, where we discussed what went well and what we need to improve for this new sprint.
+
+**Are you facing any problem or issues?**
+- So far, I haven't had any serious problems.
+
+**What have you planned for this week?**
+- We met as a team to analyze which requirements were most important or relevant for this sprint 3.
+- We organized those requirements in Excel and selected the ones we are going to develop.
+- We chose a scrum master and carried out the planning.
 
 # WEEKLY 10: 26-09-2025  
 <img width="1009" alt="imagen" src="https://github.com/user-attachments/assets/1c576a5d-d350-4dd9-8b38-b6e7ea798ee1" />
+
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- We met with the team and organized the requirements using the style and format we saw in class, and we put them in the backlog with their respective assignments.
+- I participated in the UX/UI review activity where another team evaluated what was missing from our page and how intuitive it was.
+- Based on that feedback, we refined and distributed the tasks or improvements we needed to apply for this sprint.
+- I also reviewed deliverable 3.
+
+**Are you facing any problem or issues?**
+- So far, I haven't had any serious problems.
+
+**What have you planned for this week?**
+- This week we will have a meeting with the client for our project to clarify any questions, show progress, and discuss final details.
+- I will begin developing my assigned requirements, incorporating the necessary improvements based on the feedback received.
 
 # WEEKLY 11: 03-10-2025  
 # WEEKLY 12: 10-10-2025  
