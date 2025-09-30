@@ -488,7 +488,8 @@
 - think about what to do for sprint 3
 
 # WEEKLY 9: 19-09-2025 
-![Captura de pantalla 2025-09-30 171225](https://github.com/user-attachments/assets/7b8ab644-95bb-47c0-803b-218ce1e77b11) 
+<img width="1919" height="1079" alt="Captura de pantalla 2025-09-30 171225" src="https://github.com/user-attachments/assets/7ee051d6-e88a-41f9-8d88-f462e4f3798d" />
+
 # WEEKLY 10: 26-09-2025  
 # WEEKLY 11: 03-10-2025  
 # WEEKLY 12: 10-10-2025  
