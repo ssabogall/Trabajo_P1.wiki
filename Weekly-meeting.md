@@ -551,6 +551,18 @@
 - This week we will have a meeting with the client for our project to clarify any questions, show progress, and discuss final details.
 - I will begin developing my assigned requirements, incorporating the necessary improvements based on the feedback received.
 
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+- the adjustment of requirements
+- the best organization of the group
+
+**Are you facing any problem or issues?**
+- problems when knowing which of all the aforementioned requirements to choose
+
+**What have you planned for this week?**
+- put the requirements in the backlog
+
 # WEEKLY 11: 03-10-2025  
 # WEEKLY 12: 10-10-2025  
 # WEEKLY 13: 17-10-2025  
