@@ -519,7 +519,8 @@
 - We organized those requirements in Excel and selected the ones we are going to develop.
 - We chose a scrum master and carried out the planning.
 
-# WEEKLY 10: 26-09-2025  
+# WEEKLY 10: 26-09-2025 
+ 
 <img width="1009" alt="imagen" src="https://github.com/user-attachments/assets/1c576a5d-d350-4dd9-8b38-b6e7ea798ee1" />
 
 **Alejandra Suarez Sepulveda**
