@@ -518,6 +518,19 @@
 - We met as a team to analyze which requirements were most important or relevant for this sprint 3.
 - We organized those requirements in Excel and selected the ones we are going to develop.
 - We chose a scrum master and carried out the planning.
+**Carlos David Sanchez Soto**
+---
+**What work did you complete last week?**
+- organizing meetings better
+- We started to put the possible requirements for the backlog
+
+**Are you facing any problem or issues?**
+- Problems in the view part of the screen in some part
+- problems knowing that our interface has errors for the user
+
+**What have you planned for this week?**
+- start putting the already chosen requirements into the backlog
+
 
 # WEEKLY 10: 26-09-2025 
  
