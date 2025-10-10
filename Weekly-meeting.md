@@ -501,6 +501,25 @@
 - Define the roles of each team member.
 - Divide and assign tasks for this new sprint. 
 
+**Santiago Sabogal Lozano**  
+---  
+**What work did you complete last week?**  
+- Participated in the **Sprint 2 review**, where we presented the team’s progress and closed the sprint.  
+- Supported the preparation of the **demo video** and verified the functionality of the modules before presentation.  
+- Collaborated with teammates to identify and discuss improvements for Sprint 3 during the retrospective.  
+- Helped organize the first version of the new backlog for Sprint 3.  
+
+**Are you facing any problem or issues?**  
+- Some merge conflicts occurred during the integration process.  
+- A few inconsistencies were found in the database models that required adjustments.  
+
+**What have you planned for this week?**  
+- Begin the **planning of Sprint 3**, defining new requirements and assigning tasks.  
+- Review the architecture and verify the database structure before implementing new features.  
+- Support teammates in preparing for the next development phase.  
+
+---
+
 # WEEKLY 9: 19-09-2025 
 <img width="320" alt="imagen" src="https://github.com/user-attachments/assets/10fe9cd1-0e0a-4ad6-a8fe-5ec0cf281be1" />
 
@@ -530,6 +549,25 @@
 
 **What have you planned for this week?**
 - start putting the already chosen requirements into the backlog
+
+**Santiago Sabogal Lozano**  
+---  
+**What work did you complete last week?**  
+- Participated in the **Sprint 3 planning** meeting with the team.  
+- Helped define and assign new requirements to be developed this sprint.  
+- Reviewed the feedback received from the teacher and incorporated corrections in the backlog.  
+- Set up my local environment and created the new branch for Sprint 3 development.  
+
+**Are you facing any problem or issues?**  
+- Encountered delays due to configuration issues when updating the project environment.  
+- Some requirements lacked clarity, so we needed to refine their descriptions before starting development.  
+
+**What have you planned for this week?**  
+- Begin developing the assigned requirements for Sprint 3.  
+- Work on improving the database integration for new features.  
+- Participate in the weekly follow-up meeting to ensure the team’s progress stays on track.  
+
+---
 
 
 # WEEKLY 10: 26-09-2025 
@@ -562,6 +600,25 @@
 
 **What have you planned for this week?**
 - put the requirements in the backlog
+
+**Santiago Sabogal Lozano**  
+---  
+**What work did you complete last week?**  
+- Worked on the implementation of the **new backend functionalities** for Sprint 3.  
+- Updated Django models and improved the relations between key tables.  
+- Participated in the **UX/UI feedback session**, identifying areas of improvement in the interface.  
+- Assisted teammates in integrating the backend logic with the frontend templates.  
+
+**Are you facing any problem or issues?**  
+- Encountered small synchronization issues between branches during testing.  
+- Some API endpoints required adjustments to match frontend expectations.  
+
+**What have you planned for this week?**  
+- Finalize development of assigned requirements.  
+- Conduct tests to ensure that new features are stable and integrated correctly.  
+- Start preparing documentation and evidence for **Deliverable 3**.  
+
+---
 
 # WEEKLY 11: 03-10-2025  
 # WEEKLY 12: 10-10-2025  
