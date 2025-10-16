@@ -351,8 +351,10 @@ The Entity–Relationship (ER) Diagram provides a high-level conceptual model of
 
 Tools Used:Diagram created in draw.io
 
-Link: [View ER Diagram](https://drive.google.com/file/d/1eEcrJogb1ndeq1lSHYcS9ELrqC9GByWf/view?usp=sharing)
-<img width="750" height="484" alt="image" src="https://github.com/user-attachments/assets/a60dbc18-1a93-4ae7-b959-d8b4b4321b95" />
+Link: https://drive.google.com/file/d/1wiNlBS34ekIx4EThMw_unsIFGpRkP0UL/view?usp=sharing
+<img width="1211" height="982" alt="ER_Baneton drawio (1)" src="https://github.com/user-attachments/assets/061dc221-39bf-487c-88a7-3073085f533a" />
+
+
 
 # 2. Corporate Image
 ## 2.1 Logo 
