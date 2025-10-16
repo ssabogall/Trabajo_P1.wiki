@@ -333,6 +333,8 @@ https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content
 
 # DELIVERIES 3: MPV
 # 1. Architecture & Data
+## 1.1 Deployment Diagram
+<img width="1208" height="572" alt="Captura de pantalla 2025-10-16 070629" src="https://github.com/user-attachments/assets/e47586a5-4fda-4679-b7a7-eb1e423a1045" />
 ## 1.2 Component Diagram
 
 # 2. Corporate Image
