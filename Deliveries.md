@@ -346,6 +346,13 @@ This diagram was refined based on the **requirements of the current sprint**, fo
 - Link: https://drive.google.com/file/d/1eEcrJogb1ndeq1lSHYcS9ELrqC9GByWf/view?usp=sharing
 <img width="750" height="484" alt="image" src="https://github.com/user-attachments/assets/a60dbc18-1a93-4ae7-b959-d8b4b4321b95" />
 
+## 1.2 ER Diagram
+The Entity–Relationship (ER) Diagram provides a high-level conceptual model of the core data structures within the Banetón Management System. It illustrates the main entities, their attributes, and the relationships between them, serving as the foundation for database design and system integration.
+
+Tools Used:Diagram created in draw.io
+
+Link: [View ER Diagram](https://drive.google.com/file/d/1eEcrJogb1ndeq1lSHYcS9ELrqC9GByWf/view?usp=sharing)
+<img width="750" height="484" alt="image" src="https://github.com/user-attachments/assets/a60dbc18-1a93-4ae7-b959-d8b4b4321b95" />
 
 # 2. Corporate Image
 ## 2.1 Logo 
