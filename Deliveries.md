@@ -336,6 +336,15 @@ https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content
 ## 1.1 Deployment Diagram
 <img width="1208" height="572" alt="Captura de pantalla 2025-10-16 070629" src="https://github.com/user-attachments/assets/e47586a5-4fda-4679-b7a7-eb1e423a1045" />
 ## 1.2 Component Diagram
+The **Component Diagram** provides a high-level view of the main software modules of the **Banetón Management System**, as well as their dependencies and interactions.  
+
+This diagram was refined based on the **requirements of the current sprint**, focusing on the integration of the **client landing page**, **administration dashboard**, and **inventory management system**.
+**Tools Used:**  
+- Diagram created in **draw.io**  
+- Follows **UML Component Diagram notation**
+- Link: https://drive.google.com/file/d/1eEcrJogb1ndeq1lSHYcS9ELrqC9GByWf/view?usp=sharing
+<img width="750" height="484" alt="image" src="https://github.com/user-attachments/assets/a60dbc18-1a93-4ae7-b959-d8b4b4321b95" />
+
 
 # 2. Corporate Image
 ## 2.1 Logo 
