@@ -620,7 +620,24 @@
 
 ---
 
-# WEEKLY 11: 03-10-2025  
+# WEEKLY 11: 03-10-2025
+
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- I visited the Banetón bakery and had a meeting with the owner to review progress.
+- I presented the app mockups and we discussed ideas for the brand manual.
+- I designed slides with the project's color palette, typography, and visual style.
+- I analyzed other bakeries' websites to inspire the design of our interface.
+
+**Are you facing any problem or issues?**
+- I haven't had any problems this week.
+
+**What have you planned for this week?**
+- Develop landing pages for both the client and the administrative panel.
+- Implement the About page based on the brand manual.
+- Adjust visual and navigation details to maintain consistency with Banetón's identity.
+
 # WEEKLY 12: 10-10-2025  
 # WEEKLY 13: 17-10-2025  
 # WEEKLY 14: 24-10-2025  
