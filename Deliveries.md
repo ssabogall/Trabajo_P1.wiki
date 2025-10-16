@@ -332,4 +332,54 @@ https://www.canva.com/design/DAGyQDTADsc/zID20PhGBYaRIg7t6ybHAw/edit?utm_content
 
 
 # DELIVERIES 3: MPV
+# 1. Architecture & Data
+## 1.2 Component Diagram
+
+# 2. Corporate Image
+## 2.1 Logo 
+<img width="430" height="309" alt="image" src="https://github.com/user-attachments/assets/cbc68ca5-0886-4e09-a13a-0c40e52693b8" />
+
+The **Banetón** logo represents the artisanal and natural essence of the bakery.  
+Its soft, organic shapes and warm tones convey tradition, quality, and authenticity.
+
+## 2.2 Slogan
+> **“Sánduches y panes de masa madre hechos con amor.”**
+
+This slogan reflects the brand’s core values:
+- **Tradition:** the use of natural sourdough.  
+- **Closeness:** handmade with care and passion.  
+- **Authenticity:** a unique, natural, and honest flavor experience.
+
+## 2.3 Color Palette  
+<img width="669" height="310" alt="image" src="https://github.com/user-attachments/assets/140a828f-0977-4162-ba2f-f66b096b59d8" />
+
+> **Visual Application:**  
+> - Backgrounds and sections: **#FAF3E0 (cream)**  
+> - Buttons and highlights: **#8E9775 (green)**  
+> - Text and details: **#6B4F3B (brown)**
+
+## 2.4 Typography  
+<img width="626" height="295" alt="image" src="https://github.com/user-attachments/assets/60fe8bcf-836c-442b-b072-91db3e844317" />
+
+- **Poppins:** Modern, legible, and stylish
+- **Nunito:** Warm, friendly, and readable
+ 
+> The combination of these fonts reflects **Banetón’s** essence — a modern digital bakery with a handcrafted heart.  
+> They bring harmony between tradition and innovation.
+
+## 2.5 Brand Integration in the Product Interface  
+
+<img width="798" height="400" alt="image" src="https://github.com/user-attachments/assets/b249310f-1cd4-4e53-af0c-599c24500270" />
+<img width="801" height="398" alt="image" src="https://github.com/user-attachments/assets/61beaa95-716b-42bb-a538-9a83a3060680" />
+<img width="797" height="326" alt="image" src="https://github.com/user-attachments/assets/486d5231-6ec6-4dc1-9c9b-9ad2bedc5fe9" />
+
+- **Landing Page** — showing the logo, color palette, and fonts.
+- **About Us Page** — a warm, human-focused presentation.  
+- **Admin Dashboard** — professional and visually aligned with the brand.
+
+> Across all screens of the **Banetón System**, visual elements maintain a **coherent, warm, and professional identity**, ensuring a unified user experience that strengthens the brand’s recognition, showing the logo, color palette, and fonts.
+If you would like to learn more about the Baneton brand manual and see more images, please visit https://www.canva.com/design/DAG1xWUU9lI/ahT79LhZSdy6n6vAJuKGXg/edit?utm_content=DAG1xWUU9lI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+# 3. Repository
+# 4. Video
 # DELIVERIES 3: MPV + Documentation
