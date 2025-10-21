@@ -643,7 +643,7 @@
 **Alejandra Suarez Sepulveda**
 ---
 **What work did you complete last week?**
-- - It was university vacation week, so there were no group meetings, but I still worked individually on developing the requirements assigned to me. 
+- It was university vacation week, so there were no group meetings, but I still worked individually on developing the requirements assigned to me. 
 
 **Are you facing any problem or issues?**
 - Difficulty meeting deadlines and completing some tasks on time.  
