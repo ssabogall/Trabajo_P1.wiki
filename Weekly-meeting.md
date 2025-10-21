@@ -639,7 +639,22 @@
 - Adjust visual and navigation details to maintain consistency with Banetón's identity.
 
 # WEEKLY 12: 10-10-2025  
-# WEEKLY 13: 17-10-2025  
+# WEEKLY 13: 17-10-2025
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- - It was university vacation week, so there were no group meetings, but I still worked individually on developing the requirements assigned to me. 
+
+**Are you facing any problem or issues?**
+- Difficulty meeting deadlines and completing some tasks on time.  
+- Integration issues during code merging between different branches. 
+
+**What have you planned for this week?**
+- Support the team with final code integration and testing.  
+- Update documentation and wiki with the component diagram and the Corporate Image section (Logo, Slogan, Color Palette, Typography, Brand Integration in the Product Interface). 
+- Participated in the video presentation for the sprint 3 delivery.
+- Contributed to the Sprint 3 review meeting. 
+
 # WEEKLY 14: 24-10-2025  
 # WEEKLY 15: 31-10-2025  
 # WEEKLY 16: 07-11-2025
