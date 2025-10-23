@@ -656,6 +656,8 @@
 - Contributed to the Sprint 3 review meeting. 
 
 # WEEKLY 14: 24-10-2025  
+![WhatsApp Image 2025-10-23 at 13 59 07_f7e8be06](https://github.com/user-attachments/assets/239f7e4c-9476-4a4d-b1d1-29fa67c1eced)
+
 # WEEKLY 15: 31-10-2025  
 # WEEKLY 16: 07-11-2025
 
