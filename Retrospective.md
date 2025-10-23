@@ -42,4 +42,20 @@
 - Canceling meetings at the last minute or making excuses without arranging another meeting time. 
 
 # Retrospective Sprint 3:
+
+## Continue (Best Practices)
+- meeting with the client
+- making atomic developments
+
+## Start (Process Improvements)
+- integrate all funcitonalities
+- testing app
+- watching what other functionality can be added
+- schedule for previews developments
+- attend most of the meetings
+
+## Stop (Process Problems & Bottlenecks)
+-dont procastinate
+
+
 # Retrospective Sprint 4:
