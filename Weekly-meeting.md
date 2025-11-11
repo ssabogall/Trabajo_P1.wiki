@@ -658,6 +658,44 @@
 # WEEKLY 14: 24-10-2025  
 ![WhatsApp Image 2025-10-23 at 13 59 07_f7e8be06](https://github.com/user-attachments/assets/239f7e4c-9476-4a4d-b1d1-29fa67c1eced)
 
-# WEEKLY 15: 31-10-2025  
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- The **Sprint 3 delivery** was presented.  
+- Participated in the **Sprint Review** and **Sprint Retrospective** meetings.  
+- Discussed feedback received and improvements for the next sprint.
+
+
+**Are you facing any problem or issues?**
+- No issues were encountered this week.  
+
+
+**What have you planned for this week?**
+- Held a team meeting to define roles and responsibilities.  
+- Decided who will take the role of **Scrum Master** for the current sprint.  
+- Reviewed the pending requirements and identified which ones still need to be developed.  
+- Defined the final four requirements to be completed in the upcoming sprint.  
+- Started organizing the initial tasks for the new sprint development phase.  
+
+
+# WEEKLY 15: 31-10-2025
+**Alejandra Suarez Sepulveda**
+---
+**What work did you complete last week?**
+- The team defined the initial roles for Sprint 4.  
+- I was assigned a specific requirement to develop during this sprint. 
+
+
+**Are you facing any problem or issues?**
+-  No issues were encountered this week. 
+
+
+**What have you planned for this week?**
+- Started the development of my assigned requirement for Sprint 4.  
+- Reviewed and advanced in the progress of the current sprint delivery.  
+- Focused on final improvements and refinements for the project.  
+- Worked on organizing and improving the wiki documentation for better clarity.  
+
+
 # WEEKLY 16: 07-11-2025
 
