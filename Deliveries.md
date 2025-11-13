@@ -401,8 +401,10 @@ If you would like to learn more about the Baneton brand manual and see more imag
 https://youtu.be/fwSwzclr8Fs
 # Deliverable 4: PMV + Documentation
 # 1. Project requirements
-<img width="1285" alt="imagen" src="https://github.com/user-attachments/assets/c3af01a0-9c4d-46ce-afc4-a96b7a1dbc18" />
+<img width="1285" height="300" alt="imagen" src="https://github.com/user-attachments/assets/c3af01a0-9c4d-46ce-afc4-a96b7a1dbc18" />
 <img width="1287" alt="imagen" src="https://github.com/user-attachments/assets/d079d97a-0279-405b-af6b-8574e8624d52" />
+
+Link: https://eafit-my.sharepoint.com/:x:/g/personal/masuarezs1_eafit_edu_co/ESnO0oamQjFPsDSfwh-nZSQBNwGWQQIGdmWxb6JgsFpIwA?e=ILsFuJ
 
 # 2. System design
 ## 2.1. Deployment View
