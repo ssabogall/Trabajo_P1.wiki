@@ -408,9 +408,18 @@ Link: https://eafit-my.sharepoint.com/:x:/g/personal/masuarezs1_eafit_edu_co/ESn
 
 # 2. System design
 ## 2.1. Deployment View
-<img width="857" alt="imagen" src="https://github.com/user-attachments/assets/b51c438a-6788-4d5f-bc11-0057e4a1d52c" />
+![WhatsApp Image 2025-11-12 at 10 55 16 PM](https://github.com/user-attachments/assets/6c94b247-273e-4982-85ee-b4bc594fd552)
 
 ## 2.2. Implementation View
+The **Component Diagram** provides a high-level view of the main software modules of the **Banetón Management System**, as well as their dependencies and interactions.  
+
+This diagram was refined based on the **requirements of the current sprint**, focusing on the integration of the **client landing page**, **administration dashboard**, and **inventory management system**.
+**Tools Used:**  
+- Diagram created in **draw.io**  
+- Follows **UML Component Diagram notation**
+- Link: https://drive.google.com/file/d/1eEcrJogb1ndeq1lSHYcS9ELrqC9GByWf/view?usp=sharing
+![WhatsApp Image 2025-11-12 at 11 19 47 PM](https://github.com/user-attachments/assets/3f4f8525-d5d8-4c1c-8978-cec132755a64)
+
 ## 2.3. Data Model
 # 3. Repository
 # 4. Video
