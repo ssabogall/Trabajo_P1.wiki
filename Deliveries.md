@@ -399,4 +399,11 @@ If you would like to learn more about the Baneton brand manual and see more imag
 # 3. Repository
 # 4. Video
 https://youtu.be/fwSwzclr8Fs
-# DELIVERIES 3: MPV + Documentation
+# Deliverable 4: PMV + Documentation
+# 1. Project requirements
+# 2. System design
+## 2.1. Deployment View
+## 2.2. Implementation View
+## 2.3. Data Model
+# 3. Repository
+# 4. Video
