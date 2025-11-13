@@ -401,6 +401,8 @@ If you would like to learn more about the Baneton brand manual and see more imag
 https://youtu.be/fwSwzclr8Fs
 # Deliverable 4: PMV + Documentation
 # 1. Project requirements
+<img width="1285" height="507" alt="imagen" src="https://github.com/user-attachments/assets/c3af01a0-9c4d-46ce-afc4-a96b7a1dbc18" />
+
 # 2. System design
 ## 2.1. Deployment View
 ## 2.2. Implementation View
