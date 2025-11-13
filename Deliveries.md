@@ -417,7 +417,7 @@ This diagram was refined based on the **requirements of the current sprint**, fo
 **Tools Used:**  
 - Diagram created in **draw.io**  
 - Follows **UML Component Diagram notation**
-- Link: https://drive.google.com/file/d/1eEcrJogb1ndeq1lSHYcS9ELrqC9GByWf/view?usp=sharing
+- Link: https://drive.google.com/file/d/18jopX9uXnRjADddqDKPJzPLE75zAbBUi/view?usp=drive_link
 <img width="1227" height="674" alt="Captura de pantalla 2025-11-13 135953" src="https://github.com/user-attachments/assets/76dd5a7c-1859-40da-8c38-1e12776594ce" />
 
 ## 2.3. Data Model
