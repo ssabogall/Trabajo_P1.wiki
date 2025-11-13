@@ -408,6 +408,8 @@ Link: https://eafit-my.sharepoint.com/:x:/g/personal/masuarezs1_eafit_edu_co/ESn
 
 # 2. System design
 ## 2.1. Deployment View
+<img width="857" alt="imagen" src="https://github.com/user-attachments/assets/b51c438a-6788-4d5f-bc11-0057e4a1d52c" />
+
 ## 2.2. Implementation View
 ## 2.3. Data Model
 # 3. Repository
